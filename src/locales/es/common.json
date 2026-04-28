@@ -1,0 +1,93 @@
+{
+  "app": {
+    "title": "The Atlas Horizon",
+    "tagline": "El Mundo se Encuentra Aquí"
+  },
+  "nav": {
+    "tournament": "Torneo",
+    "travelPlanner": "Planificador",
+    "hostCities": "Ciudades Anfitrionas",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse",
+    "logout": "Cerrar Sesión"
+  },
+  "login": {
+    "title": "Iniciar Sesión",
+    "subtitle": "Accede a tu espacio personal",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "rememberMe": "Recordarme",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "button": "Iniciar Sesión",
+    "noAccount": "¿No tienes cuenta?",
+    "signupLink": "Regístrate",
+    "error": "Correo o contraseña incorrectos",
+    "testAccounts": "Cuentas de prueba",
+    "admin": "Administrador",
+    "user": "Usuario"
+  },
+  "signup": {
+    "title": "Crear una cuenta",
+    "subtitle": "Únete a la aventura de la Copa Mundial 2030 en Marruecos",
+    "firstName": "Nombre",
+    "lastName": "Apellido",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "nationality": "Nacionalidad",
+    "country": "País de origen",
+    "language": "Idioma hablado",
+    "passport": "Número de pasaporte",
+    "document": "Documento de identidad (e-Visa Marruecos EVM)",
+    "terms": "Acepto los Términos de uso y la Política de privacidad",
+    "button": "Crear cuenta",
+    "hasAccount": "¿Ya eres miembro?",
+    "loginLink": "Iniciar Sesión",
+    "hostCities": "Ciudades Anfitrionas",
+    "matches": "Partidos",
+    "tickets": "Entradas"
+  },
+  "step1": {
+    "title": "Planifica tu viaje",
+    "subtitle": "Prepárate para un viaje por las ciudades de Marruecos",
+    "arrivalDate": "Fecha de llegada",
+    "returnDate": "Fecha de regreso",
+    "numberOfPeople": "Número de personas",
+    "travelType": "Tipo de viaje",
+    "solo": "SOLO",
+    "couple": "PAREJA",
+    "family": "FAMILIA",
+    "group": "GRUPO",
+    "next": "Siguiente paso"
+  },
+  "step2": {
+    "title": "Construye tu viaje",
+    "subtitle": "Selecciona ciudades y partidos para tu estancia",
+    "cities": "Selecciona ciudades anfitrionas",
+    "matches": "Ver entradas de partidos",
+    "next": "Siguiente paso",
+    "back": "Atrás"
+  },
+  "step3": {
+    "title": "Elige tu experiencia",
+    "subtitle": "Define el nivel de confort para tu viaje",
+    "economic": "Económico",
+    "comfort": "Confort",
+    "premium": "Premium",
+    "essential": "ESENCIAL",
+    "recommended": "RECOMENDADO",
+    "prestige": "PRESTIGIO",
+    "back": "Anterior",
+    "button": "Planificar mi viaje"
+  },
+  "errors": {
+    "required": "Por favor complete todos los campos obligatorios",
+    "terms": "Por favor acepte los términos de uso",
+    "server": "Error en el registro",
+    "network": "No se puede contactar al servidor",
+    "fileType": "Formato de archivo no soportado",
+    "fileSize": "El archivo no debe exceder 10MB"
+  },
+  "success": {
+    "registration": "¡Registro exitoso! Redirigiendo a la página de inicio de sesión..."
+  }
+}
